@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tori Kultuurikeskus – Üritused</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;background:#FAF8F4}
+a{color:#732A1F}a:hover{color:#4F1C14}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #382410;outline-offset:2px}
+header :focus-visible{outline-color:#FFFFFF}
+.hidden{display:none !important}
+</style>
+</head>
+<body>
+<div style="background: #FAF8F4; color: #2B2822; font-family: 'Open Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+
+<header style="background: #C90606; color: #FFFFFF; border-top: 6px solid #A80505">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="#" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; text-decoration: none">
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" stroke="#FFFFFF" stroke-width="2"></rect><path d="M11 28V15l9-5 9 5v13" stroke="#F0D4AA" stroke-width="2.4" stroke-linejoin="round"></path><path d="M16.5 28v-7h7v7" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 0.02em">TORI VALLA KULTUURIKESKUS</span>
+<span style="font-size: 13px; color: #FCE4E0">Tori valla kultuurielu</span>
+</span>
+</a>
+<nav aria-label="Peamenüü">
+<ul style="display: flex; flex-wrap: wrap; gap: 2px; list-style: none; margin: 0; padding: 0">
+<li><a href="#" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px; background: #A80505; color: #FFFFFF; text-decoration: none; font-weight: 600">Üritused</a></li>
+<li><a href="#" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: #FFFFFF; text-decoration: none; font-weight: 500">Huviringid</a></li>
+<li><a href="#" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: #FFFFFF; text-decoration: none; font-weight: 500">Ruumid</a></li>
+<li><a href="#" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: #FFFFFF; text-decoration: none; font-weight: 500">Galeriid</a></li>
+<li><a href="#" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: #FFFFFF; text-decoration: none; font-weight: 500">Videod</a></li>
+<li><a href="#" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; color: #FFFFFF; text-decoration: none; font-weight: 500">Kontakt</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section style="background: #F3EEE6; color: #2B2822; border-bottom: 1px solid #E2DCD2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 44px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #732A1F">Tori valla kultuurikeskuse sündmuste kava</p>
+<h1 style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: clamp(44px, 6vw, 76px); line-height: 1; font-weight: 800; letter-spacing: -0.02em; color: #382410">Üritused</h1>
+<span aria-hidden="true" style="width: 72px; height: 4px; border-radius: 2px; background: #C90606"></span>
+<p style="margin: 0; max-width: 640px; font-size: 18px; color: #5A4C3E">Kontserdid, laadad, peod ja näitused Tori valla rahvamajades, seltsimajades ja muuseumides.</p>
+<div role="search" style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px; max-width: 660px">
+<label for="otsing" style="font-size: 15px; font-weight: 600; color: #382410">Otsi üritust</label>
+<div style="display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #CFC7BA; border-radius: 14px; padding: 6px 6px 6px 16px; color: #2B2822">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A4C3E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+<input id="otsing" type="search" placeholder="Nt jõulukontsert, laat, Sindi…" autocomplete="off" style="flex: 1; min-width: 0; min-height: 48px; border: 0; background: transparent; color: #2B2822; font-size: 17px">
+<button type="button" id="otsing-tuhjenda" data-act="clearQuery" class="hidden" aria-label="Tühjenda otsing" style="width: 44px; height: 44px; border: 0; border-radius: 10px; background: #F3EEE6; color: #2B2822; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</div>
+</div>
+</section>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 72px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px">
+
+<aside aria-label="Filtrid" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+<section aria-labelledby="kalender-pealkiri" style="background: #FFFFFF; border: 1px solid #EBE8E2; border-radius: 18px; padding: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<button type="button" id="prev" data-act="prevMonth" aria-label="Eelmine kuu" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #DDD7CD; background: #FFFFFF; color: #2B2822; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<h2 id="kalender-pealkiri" style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 20px; font-weight: 700; text-align: center"></h2>
+<button type="button" id="next" data-act="nextMonth" aria-label="Järgmine kuu" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #DDD7CD; background: #FFFFFF; color: #2B2822; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+
+<div id="quick" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px"></div>
+
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-top: 18px; font-size: 12px; font-weight: 700; color: #6E5F4F; text-align: center; letter-spacing: 0.04em">
+<span>E</span><span>T</span><span>K</span><span>N</span><span>R</span><span>L</span><span>P</span>
+</div>
+<div id="cells" style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-top: 6px"></div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #6E5F4F"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #C90606"></span>Päeval on üritusi</span>
+<button type="button" id="clearRange" data-act="clearRange" class="hidden" style="min-height: 44px; padding: 0 4px; border: 0; background: transparent; color: #C90606; font-weight: 600; font-size: 14px; text-decoration: underline">Näita kogu kuud</button>
+</div>
+</section>
+
+<section aria-labelledby="kategooriad-pealkiri" style="background: #FFFFFF; border: 1px solid #EBE8E2; border-radius: 18px; padding: 20px">
+<h2 id="kategooriad-pealkiri" style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 20px; font-weight: 700">Kategooriad</h2>
+<div id="cats" style="display: flex; flex-direction: column; gap: 6px; margin-top: 14px"></div>
+</section>
+
+<section style="background: #FFFFFF; border: 1px solid #EBE8E2; border-radius: 18px; padding: 20px">
+<label for="toimumiskoht" style="display: block; font-family: 'Montserrat', sans-serif; font-size: 20px; font-weight: 700">Toimumiskoht</label>
+<select id="toimumiskoht" style="margin-top: 12px; width: 100%; min-height: 48px; border-radius: 12px; border: 1px solid #CFC7BA; background: #FFFFFF; padding: 0 12px; color: #2B2822; font-size: 16px"></select>
+</section>
+
+</aside>
+
+<section aria-labelledby="tulemused-pealkiri" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+
+<nav aria-label="Vali kuu" style="overflow-x: auto">
+<div id="months" style="display: flex; gap: 10px; padding: 2px 2px 6px"></div>
+</nav>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div>
+<h2 id="tulemused-pealkiri" style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 34px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.15"></h2>
+<p id="subheading" aria-live="polite" style="margin: 6px 0 0; color: #5A4C3E; font-size: 16px"></p>
+</div>
+<div id="active" class="hidden" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"></div>
+</div>
+
+<div id="groups" style="display: flex; flex-direction: column; gap: 24px"></div>
+
+<div id="empty" class="hidden" style="background: #FFFFFF; border: 1px dashed #C9BFB0; border-radius: 18px; padding: 56px 24px; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6E5F4F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>
+<p style="margin: 0; font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 700">Valitud filtritega üritusi ei leitud</p>
+<p style="margin: 0; color: #5A4C3E">Proovi mõnda teist kuud, kuupäeva või kategooriat.</p>
+<button type="button" data-act="reset" style="margin-top: 8px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 12px; background: #C90606; color: #FFFFFF; font-weight: 600">Tühjenda filtrid</button>
+</div>
+
+</section>
+</main>
+
+<footer style="background: #342F29; color: #E6DCCD; border-top: 6px solid #C90606">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px">
+<p style="margin: 0">Tori Kultuurikeskus · [AADRESS] · [TELEFON] · [E-POST]</p>
+<nav aria-label="Jaluse lingid">
+<ul style="display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0">
+<li><a href="#" style="color: #F0D4AA">Ligipääsetavus</a></li>
+<li><a href="#" style="color: #F0D4AA">Ürituste arhiiv</a></li>
+<li><a href="#" style="color: #F0D4AA">Ruumide rent</a></li>
+<li><a href="#" style="color: #F0D4AA">Kontakt</a></li>
+</ul>
+</nav>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var ACCENT = '#C90606';
+
+  /* ====== ANDMED: muuda ürituste nimekirja siin ====== */
+  var MONTH_KEYS = ['2026-12', '2027-01', '2027-02', '2027-03'];
+  var MONTH_NAMES = ['jaanuar', 'veebruar', 'märts', 'aprill', 'mai', 'juuni', 'juuli', 'august', 'september', 'oktoober', 'november', 'detsember'];
+  var DAY_NAMES = ['pühapäev', 'esmaspäev', 'teisipäev', 'kolmapäev', 'neljapäev', 'reede', 'laupäev'];
+  var CATS = [
+    { id: 'kontsert', label: 'Kontserdid', tag: 'Kontsert', bg: '#E4ECF8', fg: '#1C4A86' },
+    { id: 'laat', label: 'Laadad ja turud', tag: 'Laat', bg: '#FBE9DA', fg: '#8A3A0A' },
+    { id: 'pidu', label: 'Peod ja tantsuõhtud', tag: 'Pidu', bg: '#F5E3EF', fg: '#7A2260' },
+    { id: 'lastele', label: 'Lastele ja peredele', tag: 'Peredele', bg: '#E2F2E8', fg: '#1B6140' },
+    { id: 'malumang', label: 'Mälumängud', tag: 'Mälumäng', bg: '#ECE8F8', fg: '#4A378A' },
+    { id: 'naitus', label: 'Näitused', tag: 'Näitus', bg: '#EFEDE3', fg: '#575028' },
+    { id: 'teater', label: 'Teater ja kino', tag: 'Teater ja kino', bg: '#FAE4E4', fg: '#8C2222' },
+    { id: 'tootuba', label: 'Töötoad', tag: 'Töötuba', bg: '#E1F0F2', fg: '#145B66' }
+  ];
+  var VENUES = ['Tori rahvamaja', 'Tori kirik', 'Sindi seltsimaja', 'Are huvikeskus', 'Suigu seltsimaja', 'Sindi muuseum', 'Tori muuseum', 'Sauga Must Maja', 'Tammiste lasteaed', 'Tori Hobusekasvandus'];
+  var EVENTS = [
+    { d: '2026-12-07', t: '16:00', e: '', title: 'Jõuluootus Tammistes', venue: 'Tammiste lasteaed', cat: 'lastele' },
+    { d: '2026-12-08', t: '18:00', e: '21:00', title: 'Jõulu ööturg', venue: 'Tori rahvamaja', cat: 'laat' },
+    { d: '2026-12-08', t: '19:00', e: '', title: 'Mälumänguturniir SATS, III voor', venue: 'Sindi seltsimaja', cat: 'malumang' },
+    { d: '2026-12-09', t: '17:30', e: '', title: 'Jõuluootuse kontsert Saugas', venue: 'Sauga Must Maja', cat: 'kontsert' },
+    { d: '2026-12-10', t: '19:00', e: '', title: 'Jõulukontsert – INGER', venue: 'Sauga Must Maja', cat: 'kontsert' },
+    { d: '2026-12-11', t: '17:00', e: '19:00', title: 'Suur jõululaat', venue: 'Are huvikeskus', cat: 'laat' },
+    { d: '2026-12-12', t: '11:00', e: '14:00', title: 'Jõulutrall Tori Hobusekasvanduses', venue: 'Tori Hobusekasvandus', cat: 'lastele' },
+    { d: '2026-12-12', t: '15:00', e: '', title: 'Kontsert „Jõulud südames“', venue: 'Are huvikeskus', cat: 'kontsert' },
+    { d: '2026-12-13', t: '17:00', e: '', title: 'Kontsert „Jõulud jõel“', venue: 'Suigu seltsimaja', cat: 'kontsert' },
+    { d: '2026-12-13', t: '18:00', e: '', title: 'Kontsert „Jõulud tulevad lauluga“', venue: 'Tori kirik', cat: 'kontsert' },
+    { d: '2026-12-17', t: '12:30', e: '15:00', title: 'Tori valla koduste laste jõulupidu', venue: 'Toimumiskoht täpsustamisel', cat: 'lastele' },
+    { d: '2026-12-18', t: '19:00', e: '', title: 'Glamuurne aastalõpupidu', venue: 'Sindi seltsimaja', cat: 'pidu' },
+    { d: '2026-12-19', t: '12:00', e: '16:00', title: 'Tori valla koduste laste jõulupidu', venue: 'Toimumiskoht täpsustamisel', cat: 'lastele' },
+    { d: '2026-12-19', t: '19:00', e: '', title: 'Klaveriõhtu – Liliane Reiljan', venue: 'Tori rahvamaja', cat: 'kontsert' },
+    { d: '2026-12-20', t: '12:00', e: '', title: 'Arsise jõulukontsert „Hõbedane jõulurapsoodia“', venue: 'Sindi seltsimaja', cat: 'kontsert' },
+    { d: '2026-12-20', t: '18:00', e: '19:15', title: 'Rolf Roosalu kontsert „Pühad põues“', venue: 'Tori kirik', cat: 'kontsert' },
+    { d: '2026-12-25', t: '16:00', e: '', title: 'Jõulukontsert – Jaagup Tuisk ja Wanda-Helene Ollep', venue: 'Tammiste lasteaed', cat: 'kontsert' },
+    { d: '2026-12-25', t: '17:00', e: '23:00', title: 'Aastalõpupidu slaavi moodi', venue: 'Sindi seltsimaja', cat: 'pidu' },
+    { d: '2026-12-31', t: '23:00', e: '04:00', title: 'Tantsuga uude aastasse', venue: 'Sindi seltsimaja', cat: 'pidu' },
+    { d: '2027-01-09', t: '12:00', e: '15:00', title: 'Talvine meisterdamise töötuba', venue: 'Are huvikeskus', cat: 'tootuba' },
+    { d: '2027-01-12', t: '19:00', e: '', title: 'Mälumänguturniir SATS, IV voor', venue: 'Sindi seltsimaja', cat: 'malumang' },
+    { d: '2027-01-16', t: '18:00', e: '', title: 'Kinoõhtu rahvamajas', venue: 'Tori rahvamaja', cat: 'teater' },
+    { d: '2027-01-22', t: '17:00', e: '', title: 'Näituse „Talvised maastikud“ avamine', venue: 'Tori muuseum', cat: 'naitus' },
+    { d: '2027-01-30', t: '19:00', e: '', title: 'Külateatri etendus', venue: 'Suigu seltsimaja', cat: 'teater' },
+    { d: '2027-02-06', t: '11:00', e: '14:00', title: 'Kangastelgedel kudumise töötuba', venue: 'Sindi muuseum', cat: 'tootuba' },
+    { d: '2027-02-09', t: '17:00', e: '', title: 'Vastlapäeva liuguõhtu', venue: 'Tori rahvamaja', cat: 'lastele' },
+    { d: '2027-02-14', t: '19:00', e: '', title: 'Sõbrapäeva tantsuõhtu', venue: 'Sindi seltsimaja', cat: 'pidu' },
+    { d: '2027-02-24', t: '12:00', e: '', title: 'Vabariigi aastapäeva kontsert', venue: 'Tori kirik', cat: 'kontsert' },
+    { d: '2027-03-06', t: '10:00', e: '14:00', title: 'Kevadlaat', venue: 'Are huvikeskus', cat: 'laat' },
+    { d: '2027-03-13', t: '13:00', e: '', title: 'Fotonäitus „Meie küla vanad pildid“', venue: 'Sindi muuseum', cat: 'naitus' },
+    { d: '2027-03-27', t: '19:00', e: '', title: 'Teatripäeva etendus', venue: 'Tori rahvamaja', cat: 'teater' }
+  ];
+  /* ====== ANDMETE LÕPP ====== */
+
+  /* ---- abifunktsioonid ---- */
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function toIso(dt) { return dt.getFullYear() + '-' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate()); }
+  function parts(iso) { var p = iso.split('-').map(Number); return { y: p[0], m: p[1], d: p[2] }; }
+  function addDays(iso, n) { var q = parts(iso); return toIso(new Date(q.y, q.m - 1, q.d + n)); }
+  function dow(iso) { var q = parts(iso); return new Date(q.y, q.m - 1, q.d).getDay(); }
+  function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function longDate(iso) { var q = parts(iso); return cap(DAY_NAMES[dow(iso)]) + ', ' + q.d + '. ' + MONTH_NAMES[q.m - 1]; }
+  function rangeText(from, to) {
+    if (from === to) return longDate(from);
+    var a = parts(from), b = parts(to);
+    if (a.m === b.m) return a.d + '.–' + b.d + '. ' + MONTH_NAMES[b.m - 1];
+    return a.d + '. ' + MONTH_NAMES[a.m - 1] + ' – ' + b.d + '. ' + MONTH_NAMES[b.m - 1];
+  }
+  function monthLabel(key) { var q = parts(key + '-01'); return cap(MONTH_NAMES[q.m - 1]) + ' ' + q.y; }
+  function countText(n) { return n === 1 ? '1 üritus' : n + ' üritust'; }
+
+  /* ---- olek ---- */
+  var TODAY = toIso(new Date());
+  var catMap = {};
+  CATS.forEach(function (c) { catMap[c.id] = c; });
+
+  var startMonth = TODAY.slice(0, 7);
+  if (MONTH_KEYS.indexOf(startMonth) === -1) {
+    startMonth = TODAY < MONTH_KEYS[0] ? MONTH_KEYS[0] : MONTH_KEYS[MONTH_KEYS.length - 1];
+  }
+  var st = { month: startMonth, from: null, to: null, quick: null, cats: [], venue: 'all', query: '' };
+
+  function set(patch) { for (var k in patch) st[k] = patch[k]; render(); }
+
+  /* ---- elemendid ---- */
+  var $ = function (id) { return document.getElementById(id); };
+  var elSearch = $('otsing'), elSearchClear = $('otsing-tuhjenda'), elVenue = $('toimumiskoht');
+
+  elVenue.innerHTML = '<option value="all">Kõik toimumiskohad</option>' +
+    VENUES.map(function (v) { return '<option value="' + esc(v) + '">' + esc(v) + '</option>'; }).join('');
+  elVenue.addEventListener('change', function () { set({ venue: elVenue.value }); });
+  elSearch.addEventListener('input', function () { set({ query: elSearch.value }); });
+
+  /* ---- joonistamine ---- */
+  function render() {
+    var q = st.query.trim().toLowerCase();
+    var keys = MONTH_KEYS;
+    var mi = keys.indexOf(st.month);
+
+    var base = EVENTS.filter(function (ev) {
+      return ev.d >= TODAY &&
+        (st.venue === 'all' || ev.venue === st.venue) &&
+        (!q || (ev.title + ' ' + ev.venue + ' ' + catMap[ev.cat].label).toLowerCase().indexOf(q) !== -1);
+    });
+    function inRange(ev) { return st.from ? (ev.d >= st.from && ev.d <= st.to) : ev.d.slice(0, 7) === st.month; }
+    function catOk(ev) { return st.cats.length === 0 || st.cats.indexOf(ev.cat) !== -1; }
+
+    var results = base.filter(function (ev) { return inRange(ev) && catOk(ev); })
+      .sort(function (a, b) { return (a.d + a.t) < (b.d + b.t) ? -1 : 1; });
+
+    /* päevade grupid */
+    var groups = [];
+    results.forEach(function (ev) {
+      var g = groups[groups.length - 1];
+      if (!g || g.iso !== ev.d) {
+        g = { iso: ev.d, label: longDate(ev.d), isToday: ev.d === TODAY, events: [] };
+        groups.push(g);
+      }
+      g.events.push(ev);
+    });
+
+    /* kiirvalikud */
+    var dw = dow(TODAY);
+    var sat = dw === 0 ? addDays(TODAY, -1) : addDays(TODAY, 6 - dw);
+    var quickDefs = [
+      { id: 'today', label: 'Täna', from: TODAY, to: TODAY },
+      { id: 'tomorrow', label: 'Homme', from: addDays(TODAY, 1), to: addDays(TODAY, 1) },
+      { id: 'weekend', label: 'Nädalavahetus', from: sat, to: addDays(sat, 1) },
+      { id: 'week', label: 'Järgmised 7 päeva', from: TODAY, to: addDays(TODAY, 6) }
+    ];
+    $('quick').innerHTML = quickDefs.map(function (qd) {
+      var on = st.quick === qd.id;
+      return '<button type="button" data-act="quick" data-id="' + qd.id + '" aria-pressed="' + on + '" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid ' + (on ? ACCENT : '#CFC7BA') + '; background: ' + (on ? ACCENT : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : '#2B2822') + '; font-size: 14px; font-weight: 600">' + qd.label + '</button>';
+    }).join('');
+
+    /* kalender */
+    var mp = parts(st.month + '-01');
+    var lead = (new Date(mp.y, mp.m - 1, 1).getDay() + 6) % 7;
+    var nDays = new Date(mp.y, mp.m, 0).getDate();
+    var hasDates = {};
+    base.filter(catOk).forEach(function (ev) { hasDates[ev.d] = (hasDates[ev.d] || 0) + 1; });
+    var cells = '';
+    for (var i = 0; i < lead; i++) cells += '<span aria-hidden="true"></span>';
+    for (var d = 1; d <= nDays; d++) {
+      var iso = st.month + '-' + pad(d);
+      var n = hasDates[iso] || 0;
+      var past = iso < TODAY;
+      var sel = !!st.from && iso >= st.from && iso <= st.to;
+      var isT = iso === TODAY;
+      var disabled = past || n === 0;
+      var live = n && !past;
+      cells += '<button type="button" data-act="day" data-id="' + iso + '"' + (disabled && !sel ? ' disabled' : '') +
+        ' aria-pressed="' + sel + '" aria-label="' + esc(longDate(iso) + (n ? ', ' + countText(n) : ', üritusi pole')) + '"' +
+        ' style="height: 44px; padding: 0; border-radius: 10px; border: ' + (isT && !sel ? '2px solid #7C6853' : '2px solid transparent') +
+        '; background: ' + (sel ? ACCENT : (live ? '#F5EFE6' : 'transparent')) +
+        '; color: ' + (sel ? '#FFFFFF' : (disabled ? '#958979' : '#2B2822')) +
+        '; font-weight: ' + (live ? 700 : 500) + '; font-size: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-variant-numeric: tabular-nums">' +
+        '<span style="line-height: 1">' + d + '</span>' +
+        '<span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: ' + (live ? (sel ? '#FFFFFF' : ACCENT) : 'transparent') + '"></span></button>';
+    }
+    $('cells').innerHTML = cells;
+    $('kalender-pealkiri').textContent = monthLabel(st.month);
+    var prev = $('prev'), next = $('next');
+    prev.disabled = mi <= 0;
+    next.disabled = mi >= keys.length - 1;
+    prev.style.color = mi <= 0 ? '#C2B8AB' : '#2B2822';
+    next.style.color = mi >= keys.length - 1 ? '#C2B8AB' : '#2B2822';
+    $('clearRange').classList.toggle('hidden', !st.from);
+
+    /* kategooriad */
+    var scoped = base.filter(inRange);
+    var allOn = st.cats.length === 0;
+    var catHtml = '<button type="button" data-act="allCats" aria-pressed="' + allOn + '" style="min-height: 44px; display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 12px; border: 1px solid ' + (allOn ? '#2B2822' : '#EBE8E2') + '; background: ' + (allOn ? '#F5EFE6' : '#FFFFFF') + '; color: #2B2822; text-align: left; width: 100%">' +
+      '<span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; border: 2px solid #2B2822; box-sizing: border-box; flex: none"></span>' +
+      '<span style="flex: 1; font-weight: ' + (allOn ? 700 : 500) + '">Kõik üritused</span>' +
+      '<span style="font-size: 13px; color: #6E5F4F; font-variant-numeric: tabular-nums">' + scoped.length + '</span></button>';
+    CATS.forEach(function (c) {
+      var on = st.cats.indexOf(c.id) !== -1;
+      var cnt = scoped.filter(function (ev) { return ev.cat === c.id; }).length;
+      catHtml += '<button type="button" data-act="cat" data-id="' + c.id + '" aria-pressed="' + on + '" style="min-height: 44px; display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 12px; border: 1px solid ' + (on ? c.fg : '#EBE8E2') + '; background: ' + (on ? c.bg : '#FFFFFF') + '; color: #2B2822; text-align: left; width: 100%">' +
+        '<span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 4px; background: ' + c.fg + '; flex: none"></span>' +
+        '<span style="flex: 1; font-weight: ' + (on ? 700 : 500) + '">' + c.label + '</span>' +
+        (on ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2B2822" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>' : '') +
+        '<span style="font-size: 13px; color: #6E5F4F; font-variant-numeric: tabular-nums">' + cnt + '</span></button>';
+    });
+    $('cats').innerHTML = catHtml;
+
+    /* kuude riba */
+    $('months').innerHTML = keys.map(function (k) {
+      var on = st.month === k;
+      var cnt = base.filter(function (ev) { return ev.d.slice(0, 7) === k && catOk(ev); }).length;
+      var p = parts(k + '-01');
+      return '<button type="button" data-act="month" data-id="' + k + '" aria-pressed="' + on + '" style="flex: none; min-width: 148px; min-height: 60px; padding: 8px 18px; border-radius: 14px; border: 1px solid ' + (on ? ACCENT : '#DDD7CD') + '; background: ' + (on ? ACCENT : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : '#2B2822') + '; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1.25; text-align: left">' +
+        '<span style="font-weight: 700; font-size: 17px">' + cap(MONTH_NAMES[p.m - 1]) + '</span>' +
+        '<span style="font-size: 13px; color: ' + (on ? '#FCE4E0' : '#6E5F4F') + '">' + p.y + ' · ' + countText(cnt) + '</span></button>';
+    }).join('');
+
+    /* pealkiri */
+    var qActive = quickDefs.filter(function (qd) { return qd.id === st.quick; })[0];
+    var heading = monthLabel(st.month);
+    var sub = countText(results.length);
+    if (st.from) {
+      if (qActive) { heading = qActive.label; sub = rangeText(st.from, st.to) + ' · ' + sub; }
+      else { heading = rangeText(st.from, st.to); }
+    }
+    $('tulemused-pealkiri').textContent = heading;
+    $('subheading').textContent = sub;
+
+    /* aktiivsed filtrid */
+    var active = [];
+    if (q) active.push({ label: 'Otsing: „' + st.query.trim() + '“', act: 'clearQuery', id: '' });
+    if (st.from) active.push({ label: qActive ? qActive.label : rangeText(st.from, st.to), act: 'clearRange', id: '' });
+    st.cats.forEach(function (id) { active.push({ label: catMap[id].label, act: 'rmCat', id: id }); });
+    if (st.venue !== 'all') active.push({ label: st.venue, act: 'rmVenue', id: '' });
+    var elActive = $('active');
+    elActive.classList.toggle('hidden', active.length === 0);
+    elActive.innerHTML = active.map(function (af) {
+      return '<button type="button" data-act="' + af.act + '" data-id="' + esc(af.id) + '" aria-label="Eemalda filter: ' + esc(af.label) + '" style="min-height: 38px; display: inline-flex; align-items: center; gap: 8px; padding: 0 10px 0 14px; border-radius: 999px; border: 1px solid #CFC7BA; background: #FFFFFF; color: #2B2822; font-size: 14px; font-weight: 600">' + esc(af.label) +
+        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>';
+    }).join('') +
+      '<button type="button" data-act="reset" style="min-height: 44px; padding: 0 6px; border: 0; background: transparent; color: ' + ACCENT + '; font-size: 14px; font-weight: 600; text-decoration: underline">Tühjenda kõik</button>';
+
+    /* üritused */
+    $('groups').innerHTML = groups.map(function (g) {
+      return '<section aria-label="' + esc(g.label) + '" style="display: flex; flex-direction: column; gap: 10px">' +
+        '<div style="display: flex; align-items: center; gap: 12px">' +
+        '<h3 style="margin: 0; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #382410">' + esc(g.label) + '</h3>' +
+        (g.isToday ? '<span style="padding: 2px 10px; border-radius: 999px; background: #F0D4AA; color: #382410; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em">Täna</span>' : '') +
+        '<span aria-hidden="true" style="flex: 1; height: 1px; background: #E2DCD2"></span></div>' +
+        g.events.map(function (ev) {
+          var c = catMap[ev.cat];
+          return '<article style="background: #FFFFFF; border: 1px solid #EBE8E2; border-radius: 16px; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">' +
+            '<div style="flex: none; width: 78px">' +
+            '<div style="font-family: \'Montserrat\', sans-serif; font-size: 24px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums">' + esc(ev.t) + '</div>' +
+            (ev.e ? '<div style="font-size: 13px; color: #6E5F4F; margin-top: 2px">kuni ' + esc(ev.e) + '</div>' : '') + '</div>' +
+            '<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 6px">' +
+            '<h4 style="margin: 0; font-family: \'Montserrat\', sans-serif; font-size: 20px; font-weight: 700; line-height: 1.25">' + esc(ev.title) + '</h4>' +
+            '<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 15px; color: #5A4C3E">' +
+            '<span style="padding: 3px 10px; border-radius: 999px; background: ' + c.bg + '; color: ' + c.fg + '; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">' + c.tag + '</span>' +
+            '<span style="display: inline-flex; align-items: center; gap: 6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>' + esc(ev.venue) + '</span>' +
+            '</div></div>' +
+            '<a href="#" aria-label="Vaata lähemalt: ' + esc(ev.title) + '" style="flex: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border-radius: 12px; border: 1px solid #CFC7BA; color: #2B2822; text-decoration: none; font-weight: 600; font-size: 15px">Vaata lähemalt<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>' +
+            '</article>';
+        }).join('') + '</section>';
+    }).join('');
+
+    var elEmpty = $('empty');
+    elEmpty.classList.toggle('hidden', results.length !== 0);
+    elEmpty.style.display = results.length === 0 ? 'flex' : '';
+
+    /* otsinguvälja nupp */
+    elSearchClear.classList.toggle('hidden', st.query.length === 0);
+    if (elSearch.value !== st.query) elSearch.value = st.query;
+    elVenue.value = st.venue;
+  }
+
+  /* ---- klõpsud ---- */
+  var QUICK_CACHE = function (id) {
+    var dw = dow(TODAY);
+    var sat = dw === 0 ? addDays(TODAY, -1) : addDays(TODAY, 6 - dw);
+    return {
+      today: [TODAY, TODAY],
+      tomorrow: [addDays(TODAY, 1), addDays(TODAY, 1)],
+      weekend: [sat, addDays(sat, 1)],
+      week: [TODAY, addDays(TODAY, 6)]
+    }[id];
+  };
+
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-act]');
+    if (!el || el.disabled) return;
+    var act = el.getAttribute('data-act');
+    var id = el.getAttribute('data-id') || '';
+    var focusKey = act + '|' + id;
+    var mi = MONTH_KEYS.indexOf(st.month);
+
+    switch (act) {
+      case 'quick':
+        if (st.quick === id) set({ from: null, to: null, quick: null });
+        else { var r = QUICK_CACHE(id); set({ from: r[0], to: r[1], quick: id, month: r[0].slice(0, 7) }); }
+        break;
+      case 'day':
+        if (st.from === id && st.to === id) set({ from: null, to: null, quick: null });
+        else set({ from: id, to: id, quick: null });
+        break;
+      case 'prevMonth': if (mi > 0) set({ month: MONTH_KEYS[mi - 1], from: null, to: null, quick: null }); break;
+      case 'nextMonth': if (mi < MONTH_KEYS.length - 1) set({ month: MONTH_KEYS[mi + 1], from: null, to: null, quick: null }); break;
+      case 'month': set({ month: id, from: null, to: null, quick: null }); break;
+      case 'allCats': set({ cats: [] }); break;
+      case 'cat':
+        set({ cats: st.cats.indexOf(id) !== -1 ? st.cats.filter(function (x) { return x !== id; }) : st.cats.concat([id]) });
+        break;
+      case 'rmCat': set({ cats: st.cats.filter(function (x) { return x !== id; }) }); break;
+      case 'rmVenue': set({ venue: 'all' }); break;
+      case 'clearRange': set({ from: null, to: null, quick: null }); break;
+      case 'clearQuery': set({ query: '' }); elSearch.focus(); return;
+      case 'reset': set({ from: null, to: null, quick: null, cats: [], venue: 'all', query: '' }); break;
+    }
+
+    /* klaviatuurifookus tagasi uuele nupule */
+    var again = document.querySelector('[data-act="' + act + '"][data-id="' + id + '"]');
+    if (again && !again.disabled) again.focus();
+    else if (focusKey && el.id && $(el.id)) $(el.id).focus();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
